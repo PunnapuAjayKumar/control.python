@@ -165,3 +165,7 @@ for i in range(len(user)):
 
 
 
+#16-> Character Position: Take a string and print each character along with its index position.
+user=str(input('enter the name:')) 
+for i in range(len(user)):
+        print(user[i],'index position:',i)
