@@ -161,11 +161,201 @@ for i in range(len(user)):
 user=str(input('enter the name:')) 
 for i in range(len(user)):
         print(user[i],'index position:',i)
+
+
+#17-> Find Spaces: Take a sentence and identify how many spaces are present using a for loop.
+user=str(input('enter the value:'))
+count = 0
+
+for i in range(len(user)):
+    if user[i] == ' ':
+        count += 1
+
+print('Total spaces:', count)
+
+#18-> First and Last Character: Take a string and check whether its first and last characters are equal.
+user='madam'
+
+if user[0]==user[-1]:
+     print('it is a same')
+else:
+    print('it is not same')
+
+
+#19-> Character Comparison: Take a string and identify whether each character comes before or after the letter M alphabetically.
+user = 'majdy'
+
+for i in range(len(user)):
+    if user[i].lower() > 'm':
+        print(user[i],'comes after m')
+    elif user[i].lower() < 'm':
+        print(user[i],'comes before m')
+    else:
+        print(user[i],'is equal to m')
+
+
+#20-> Repeated Characters: Take a string and identify which characters occur more than once. (Use a single for loop.)
+user=input('enter a string:')
+for i in range(len(user)):
+     if user.count(user[i])>1:
+          if user[i] not in user[:i]:
+               print(user[i],'it is repeated')
+
+
+#21-> Find Maximum: Create a list of numbers and find the largest number using a single for loop.
+num=[10,50,20,40,90,100,80,70]
+max=num[0]
+for i in range(len(num)):
+    if num[i]>max:
+        max=num[i]
+print(max)
+  
+
+#22-> Find Minimum: Create a list of numbers and find the smallest number using a single for loop.
+num=[10,3,48,94,100,83,0,1,48,9]
+min=num[0]
+for i in range(len(num)):
+    if num[i]<min:
+        min=num[i]
+print(min)
+
+
+#23-> Sum of Numbers: Create a list and calculate the sum of all its elements using a for loop.
+num=[10,50,20,40,90,100,80,70]
+sum=0
+for i in range(len(num)):
+    sum=sum+num[i]
+print(sum)
+
+
+#24-> Count Even and Odd: Create a list and count how many even and odd numbers are present.
+num=[10,50,20,40,1,7,80,70,3]
+even=0
+odd=0
+for i in range(len(num)):
+    if num[i]%2==0:
+        even+=1
+        
+        print(num[i],'it is a even')
+    else:
+        odd+=1
+    
+        print(num[i],'it is a odd')
+print(even,'count of even')
+print(odd,'count of odd')
+
+
+#25-> Separate Positive and Negative: Create a list and identify positive, negative, and zero values.
+num=[2,4,-4,94,0,9,-3,5,-9,-33,44,-39,0]
+for i in range(len(num)):
+    if num[i]>0:
+        print(num[i],'it is a positive')
+    elif num[i]==0:
+        print(num[i],'it is a zero')
+    else:
+        print(num[i],'it is a negative')
+
+
+#26-> Find Duplicate Numbers: Create a list and identify numbers that appear more than once. (Use a single for loop.)
+num=[20,44,45,78,20,44,89,90,4,3,2,4]
+count=0
+for i in range(len(num)):
+   if num.count(num[i])>1:
+        if num[i] not in num[:i]:
+             print(num[i],'it is a repeated')
+
+
+#27-> Compare Two Lists: Create two lists and compare their elements at the same index to check whether they are equal or different.
+num=[2,4,6,8,9,3,5]
+num1=[1,5,6,8,3,3,2]
+
+for i in range(len(num)):
+    if num[i]==num1[i]:
+        print(num[i],num1[i],'they are equal')
+    else:
+        print(num[i],num1[i],'they are different')
+
+
+#28-> Student Marks: Create a list of student marks and classify each mark:
+#90–100: Grade A
+#75–89: Grade B
+#50–74: Grade C
+#35–49: Grade D
+#Below 35: Fail
+num=[75,98,55,76,30,89,20,50]
+for i in range(len(num)):
+    if num[i]>=90 and num[i]<=100:
+        print(num[i],'grade A')
+    elif num[i]>=75 and num[i]<=89:
+        print(num[i],'grade B')
+    elif num[i]>=50 and num[i]<=74:
+        print(num[i],'grade C')
+    elif num[i]>=35 and num[i]<=49:
+        print(num[i],'grade D')
+    else:
+        print(num[i],'fail')
+
+
+#29-> Shopping Discount: Create a list of product prices and calculate discounts:
+#Above ₹5,000: 20% discount
+#₹2,000–₹5,000: 10% discount
+#Below ₹2,000: No discount
+num=[3000,2500,5000,7000,1000,3500,5200,3199,4999,2997]
+
+for i in range(len(num)):
+    if num[i]>=5000:
+        dis=num[i]*20/100
+        print(num[i],'20% discount:',dis)
+    elif num[i]>2000 and num[i]<5000:
+        dis=num[i]*10/100
+        print(num[i],'10% discount:', dis)
+    else:
+        print(num[i],'no discount')
+   
+
+#30-> Password Validation: Take a password string and check whether it contains:
+#At least one uppercase letter
+#At least one lowercase letter
+#At least one digit
+#At least one special character
+
+
+user=input('enter the password:')
+
+upper=0
+lower=0
+digit=0
+special=0
+
+
+for i in range(len(user)):
+    if user[i].isupper():
+        upper+=1
+        print(user[i],'it is uppercase letter')
+    elif user[i].islower():
+        lower+=1
+        print(user[i],'it is a lowercase letter')
+    elif user[i].isdigit():
+        digit+=1
+        print(user[i],'it is a digit')
+    else:
+        special+=1
+        print(user[i],'it is a special character')
+
+if upper>0 and lower>0 and digit>0 and special>0:
+    print('it is a valid password')
+else:
+    print('it is not a valid password')
 '''
 
 
 
-#16-> Character Position: Take a string and print each character along with its index position.
-user=str(input('enter the name:')) 
-for i in range(len(user)):
-        print(user[i],'index position:',i)
+
+
+
+
+               
+          
+
+
+
