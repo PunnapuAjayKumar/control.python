@@ -1,4 +1,4 @@
-'''
+
 # 1-> Positive or Negative: Create a list of numbers and use a for loop to check whether each number is positive, negative, or zero.
 num=[2,5,6,76,9,0,-2,-6,-8,-5]
 for i in range(len(num)):
@@ -346,7 +346,7 @@ if upper>0 and lower>0 and digit>0 and special>0:
     print('it is a valid password')
 else:
     print('it is not a valid password')
-'''
+
 
 
 
