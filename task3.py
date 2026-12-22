@@ -1,5 +1,5 @@
 #1-> Write a Python program to find the highest number in a list using two for loops.
-'''
+
 num=[20,40,5,69,3,92,84,94,100,4,9]
 n=len(num)
 max=num[0]
@@ -290,4 +290,137 @@ for i in range(n):
     
 
 print('it is appear only one in list:',total)
-'''
+
+#21-> Write a Python program to compare each element with every other element in a list and print equal numbers.
+num=[4,6,2,4,6,8,9,18,9,23]
+n=len(num)
+search=0
+for i in range(n):
+    for j in range(i+1,n):
+        if num[i]==num[j]:
+            search+=1
+            print(num[i],'it is a equal')
+
+print(search,'it is the equal number')
+
+
+#22-> Write a Python program to find pairs of numbers whose sum is 10.
+num=[4,6,2,4,6,8,9,18,9,23]
+n=len(num)
+sum=0
+for i in range(n):
+    for j in range(i+1,n):
+            if num[i]+num[j]==10:
+                  sum+=1
+                  print(num[i], '+', num[j],'=10')
+print('total pair of sum 10:', sum)
+
+
+#23-> Write a Python program to find pairs of numbers whose difference is 5.
+num=[4,6,2,4,6,8,9,18,9,23]
+#num=[1,6,2,7]
+
+n=len(num)
+count=0
+
+for i in range(n):
+    for j in range(i+1,n):
+        if abs(num[i] - num[j]) == 5:
+            count += 1
+            print(num[i], '-', num[j],'=5')
+
+print('total pairs difference 5:', count)
+
+
+#24-> Write a Python program to find pairs of numbers where the first number is greater than the second number.
+num=[4,6,2,4,6,8,9,18,9,23]
+n=len(num)
+count=0
+
+for i in range(n):
+    for j in range(i+1,n):
+        if num[i]>num[j]:
+           
+                print(num[i],'>',num[j])
+                count+=1
+                
+
+print('first is greatest of second:',count)
+
+
+#25-> Write a Python program to count how many pairs have an equal value.
+num=[4,6,2,4,6,8,9,18,9,23]
+n=len(num)
+count=0
+
+for i in range(n):
+    for j in range(i+1,n):
+        if num[i]==num[j]:
+            print(num[i],'=',num[j])
+            count+=1
+print('it is a equal value:',count)
+
+
+#26-> Write a Python program to find pairs of even numbers in a list.
+num=[4,6,2,4,6,8,9,18,9,23]
+n=len(num)
+count=0
+for i in range(n):
+    for j in range(i+1,n):
+        if num[i]%2==0 and num[j]%2==0:
+            #if num[i]==num[j]:
+                print(num[i],',',num[j])
+                count+=1
+print('it is a even pair:',count)
+
+
+#27-> Write a Python program to find pairs of odd numbers in a list.
+num=[4,6,2,4,6,8,9,18,9,23]
+n=len(num)
+count=0
+for i in range(n):
+    for j in range(i+1,n):
+        if num[i]%2!=0 and num[j]%2!=0:
+            print(num[i], ',' ,num[j])
+            count+=1
+print('total pair of odd number:',count)
+
+
+#28-> Write a Python program to find pairs where both numbers are divisible by 3.
+num=[2,4,3,9,6,12,15,84,99,38,92,48]
+n=len(num)
+count=0
+
+for i in range(n):
+    for j in range(i+1,n):
+        if num[i]%3==0 and num[j]%3==0:
+            print(num[i], ',', num[j])
+            count+=1
+print('total pair divisible by 3', count)
+
+
+#29-> Write a Python program to check whether a list contains duplicate elements.
+num=[4,6,2,4,6,8,9,18,9,23]
+n=len(num)
+count=0
+
+for i in range(n):
+    for j in range(i+1,n):
+        if num[i]==num[j]:
+            if num[i] not in num[:i]:
+                print(num[i],'it is aduplicate')
+                count+=1
+print('total number is a duplicate:',count)
+
+
+#30-> Write a Python program to find all pairs of numbers whose product is 20.
+num=[4,6,2,4,6,8,9,18,9,23,4,5]
+n=len(num)
+count=0
+
+for i in range(n):
+    for j in range(i+1,n):
+        if num[i] * num[j]==20:
+            print(num[i], ',', num[j])
+            count+=1
+print('total pair of number whose product 20:',count)
